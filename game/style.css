@@ -1,0 +1,96 @@
+/* Don't Be Dinner! — page styles. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: #241a12;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#wrap {
+  width: min(100vw, calc((100vh - 48px) * 16 / 9));
+  max-width: 1280px;
+  padding: 8px;
+}
+
+#stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6), 0 0 0 4px #4a3220;
+  background: #f7c873;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+#touch-controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  display: none;
+  justify-content: space-between;
+  padding: 0 14px;
+  pointer-events: none;
+}
+
+#touch-controls button {
+  pointer-events: auto;
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #fff;
+  opacity: 0.85;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+#touch-controls button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+}
+
+#btn-jump {
+  width: 92px;
+  height: 92px;
+  font-size: 18px;
+  background: #e07840;
+}
+
+#btn-slide {
+  width: 76px;
+  height: 76px;
+  font-size: 15px;
+  background: #5b7a3a;
+  align-self: flex-end;
+}
+
+#hint {
+  margin-top: 8px;
+  text-align: center;
+  color: #c9a06a;
+  font-size: 14px;
+}
+
+@media (pointer: coarse) {
+  #touch-controls { display: flex; }
+  #hint { display: none; }
+}

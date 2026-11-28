@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Don't Be Dinner! — The Great Turkey Escape</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="stage">
+    <canvas id="game" width="960" height="540" aria-label="Don't Be Dinner! A turkey escape game"></canvas>
+    <div id="touch-controls">
+      <button id="btn-slide" type="button" aria-label="Slide">SLIDE</button>
+      <button id="btn-jump" type="button" aria-label="Jump">JUMP</button>
+    </div>
+  </div>
+  <p id="hint">Space / ↑ / click: jump (twice for double jump) &nbsp;·&nbsp; ↓ / S: slide &nbsp;·&nbsp; P: pause &nbsp;·&nbsp; M: mute &nbsp;·&nbsp; R: restart</p>
+</div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/turkey.js"></script>
+<script src="src/farmer.js"></script>
+<script src="src/world.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
